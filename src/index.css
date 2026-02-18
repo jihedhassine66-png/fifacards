@@ -1,0 +1,64 @@
+
+.page-container {
+  min-height: 100vh;
+  width: 100%;
+  /* Dégradé linéaire très sombre et élégant */
+  background: linear-gradient(135deg, #0A1128 0%, #010409 100%);
+  
+  /* Centre les cartes à l'écran */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  font-family: 'Arial', sans-serif; 
+}
+
+.page-title {
+  color: #FFFFFF;
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 2rem;
+  /* Un petit effet de brillance sur le titre */
+  text-shadow: 0 0 10px rgba(59, 130, 246, 0.5); 
+}
+.player-card {
+  background-color: #172554;
+  border: 1px solid rgba(59, 130, 246, 0.3); /* Bordure bleue semi-transparente */
+  border-radius: 16px; /* Coins bien arrondis */
+  width: 250px;
+  padding-bottom: 20px;
+  overflow: hidden; /* Pour que l'image ne dépasse pas des coins arrondis */
+  
+  /* Ombre portée pour détacher la carte du fond noir */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  
+  /* Petite transition sympa pour le survol */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.player-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(59, 130, 246, 0.4);
+  border-color: #FBBF24; /* La bordure devient Or au survol ! */
+}
+.player-name {
+  color: #FFFFFF;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 15px 0 5px 0;
+  text-transform: capitalize;
+}
+
+.player-stats {
+  color: #93C5FD; /* Bleu clair pour que ça reste lisible mais moins fort que le nom */
+  text-align: center;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  padding: 0 10px;
+}
+.stat-label {
+  color: #FBBF24; /* Or TOTY */
+  font-weight: bold;
+}
